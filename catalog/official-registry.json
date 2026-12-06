@@ -665,6 +665,18 @@
         "agents-automation"
       ],
       "note": "Individual author; public repo, MIT, pinned to 2.0.2. Read-only: reads Claude Code workflow files under ~/.claude/projects, so it shows nothing for other harnesses. GET-only Python routes; needs agent.apps_allow_third_party. Launcher only prefills the composer. No storage, network, cron or MCP."
+    },
+    {
+      "name": "voice-mode",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bunny-Developer-Org/kirocrew-voice-mode-app.git",
+        "ref": "v0.2.0"
+      },
+      "categories": [
+        "productivity"
+      ],
+      "note": "Individual author; public repo, MIT, pinned to v0.2.0 (2ba46a2). Voice relay for the current session via Gemini Live or Grok Voice, user brings own API keys. Python backend, network, sessionApproval, /api/chat; macOS only."
     }
   ],
   "removed": [],
